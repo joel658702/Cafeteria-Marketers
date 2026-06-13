@@ -1,0 +1,67 @@
+/* Google Fonts Import for Industrial Aesthetics */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;850&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+
+/* Base style resets */
+body {
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+  letter-spacing: -0.015em;
+  background-color: #f5f5f4; /* Stone base for flour contrast */
+}
+
+/* Customized Industrial Scrollbars to preserve legibility */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f0ee;
+  border-left: 2px solid #e7e5e4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d6d3d1;
+  border: 2px solid #f1f0ee;
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a29e;
+}
+
+/* Custom interactive classes */
+.shadow-bold {
+  box-shadow: 4px 4px 0px 0px #1c1917;
+}
+
+.shadow-giant {
+  box-shadow: 8px 8px 0px 0px #1c1917;
+}
+
+.border-3 {
+  border-width: 3px;
+}
+
+.bg-green-105 {
+  background-color: rgb(220 252 231);
+}
+
+.bg-red-105 {
+  background-color: rgb(254 226 226);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.font-heavy {
+  font-weight: 900;
+}

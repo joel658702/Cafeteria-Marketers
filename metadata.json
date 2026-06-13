@@ -1,0 +1,6 @@
+{
+  "name": "Super Pan Command Center",
+  "description": "Industrial Command Center for Super Pan. Touch-first POS, critical supply tracker, INVIMA audit dashboard, and oven telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

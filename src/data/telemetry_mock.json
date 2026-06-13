@@ -1,0 +1,122 @@
+[
+  {
+    "horno_id": "HR-01",
+    "timestamp": "2026-06-13T16:00:00Z",
+    "temperatura_interna_c": 210,
+    "humedad_relativa_porcentaje": 45,
+    "estado_puerta": "Cerrada",
+    "consumo_energia_kw": 5.2
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:00:00Z",
+    "temperatura_interna_c": 190,
+    "humedad_relativa_porcentaje": 35,
+    "estado_puerta": "Cerrada",
+    "consumo_energia_kw": 4.8
+  },
+  {
+    "horno_id": "HR-03",
+    "timestamp": "2026-06-13T16:00:00Z",
+    "temperatura_interna_c": 220,
+    "humedad_relativa_porcentaje": 50,
+    "estado_puerta": "Cerrada",
+    "consumo_energia_kw": 6.1
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:01:00Z",
+    "temperatura_interna_c": 190,
+    "humedad_relativa_porcentaje": 35,
+    "estado_puerta": "Cerrada",
+    "consumo_energia_kw": 4.8
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:02:00Z",
+    "temperatura_interna_c": 191,
+    "humedad_relativa_porcentaje": 36,
+    "estado_puerta": "Cerrada",
+    "consumo_energia_kw": 4.9
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:03:00Z",
+    "temperatura_interna_c": 150,
+    "humedad_relativa_porcentaje": 20,
+    "estado_puerta": "Abierta",
+    "consumo_energia_kw": 2.1
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:04:00Z",
+    "temperatura_interna_c": 150,
+    "humedad_relativa_porcentaje": 20,
+    "estado_puerta": "Abierta",
+    "consumo_energia_kw": 2.1
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:05:00Z",
+    "temperatura_interna_c": 150,
+    "humedad_relativa_porcentaje": 20,
+    "estado_puerta": "Abierta",
+    "consumo_energia_kw": 2.1
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:06:00Z",
+    "temperatura_interna_c": 150,
+    "humedad_relativa_porcentaje": 20,
+    "estado_puerta": "Abierta",
+    "consumo_energia_kw": 2.1
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:07:00Z",
+    "temperatura_interna_c": 150,
+    "humedad_relativa_porcentaje": 20,
+    "estado_puerta": "Abierta",
+    "consumo_energia_kw": 2.1
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:08:00Z",
+    "temperatura_interna_c": 150,
+    "humedad_relativa_porcentaje": 20,
+    "estado_puerta": "Abierta",
+    "consumo_energia_kw": 2.1
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:09:00Z",
+    "temperatura_interna_c": 150,
+    "humedad_relativa_porcentaje": 20,
+    "estado_puerta": "Abierta",
+    "consumo_energia_kw": 2.1
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:10:00Z",
+    "temperatura_interna_c": 175,
+    "humedad_relativa_porcentaje": 28,
+    "estado_puerta": "Cerrada",
+    "consumo_energia_kw": 6.5
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:11:00Z",
+    "temperatura_interna_c": 188,
+    "humedad_relativa_porcentaje": 33,
+    "estado_puerta": "Cerrada",
+    "consumo_energia_kw": 5.8
+  },
+  {
+    "horno_id": "HR-02",
+    "timestamp": "2026-06-13T16:12:00Z",
+    "temperatura_interna_c": 190,
+    "humedad_relativa_porcentaje": 35,
+    "estado_puerta": "Cerrada",
+    "consumo_energia_kw": 4.8
+  }
+]
